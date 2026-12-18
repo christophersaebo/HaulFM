@@ -1,6 +1,6 @@
 # Haul.FM Desktop Application
 
-An official desktop radio widget for Haul.FM.
+An unofficial desktop radio widget for Haul.FM.
 
 ## Download
 
